@@ -1,0 +1,1 @@
+List all dublincore fields and their descriptions
