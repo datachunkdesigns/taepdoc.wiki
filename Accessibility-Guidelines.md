@@ -1,1 +1,0 @@
-Process to follow for checking accessibility and clarifying policy
