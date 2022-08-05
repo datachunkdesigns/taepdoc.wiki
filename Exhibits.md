@@ -38,6 +38,8 @@ How-To - Simple Knight Labs Storymaps Tutorial: https://www.gilderlehrman.org/si
 
 Make a copy of the [TAEP Exhibit Information document](https://docs.google.com/spreadsheets/d/1WZfpkx6ecolIhTAhmV2OkVV8taiBtVCRPknpU6iKfwA/edit#gid=0), share with Paul and update as exhibit is developed.
 
+***
+
 ### Timelines
 
 All timeline spreadsheets should be created and saved within the timeline spreadsheets folder. Please see Paul for folder access.
@@ -67,16 +69,10 @@ Customized Instructions Creating Embed Code for TAEP Timeline Exhibits
 10. Review the timeline
 11. Copy and paste the embed code into your TAEP Exhibit Information Document
 
-## Juncture Visual Essays
+***
+
+### Juncture Visual Essays
 
 ***
 
-## Storymaps
-
-***
-
-## Timelines
-
-***
-
-## Website based exhibits
+### Website based exhibits
