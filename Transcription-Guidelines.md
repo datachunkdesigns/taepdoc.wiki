@@ -1,4 +1,4 @@
-## Transcribing Documents
+## Overview
 
 Document transcriptions are the building blocks of much of the editorial work at the Edison Papers.  We will use these searchable-text files pretty much every day for several years.  We are also making them available online to the public, where they will be useful tools to readers and researchers for the indefinite future.  Transcriptions need not be perfect, but they should be reasonably correct.  Making them is time-consuming and often tedious work.  We appreciate the time, effort, and attention you put into them. 
 
@@ -17,16 +17,17 @@ Asking questions is essential to learning this or any complex task.  We expect a
 7. Clicking on each document will open it. 
 8. In a document, scroll down to the viewer pane.  Use the control at upper left to enlarge or rotate image.  To move through the image, grab it in the viewer or slide the view frame through the thumbnail image.   You can also see individual documents in the legacy edition: http://edison.rutgers.edu/singldoc.htm.
 
-Starting the Transcription (Word Documents Only):
+## Starting the Transcription (Word Documents Only):
 
-9) Create a Word document (or open an existing one) and save it as "Folder.FolderName_YourName" (example:  D9014.Family_Louie).  One file per book or folder.
-10) Copy and paste the title for each document at the top of the transcription.  For example,
+9. Create a Word document (or open an existing one) and save it as "Folder.FolderName_YourName" (example:  D9014.Family_Louie).  One file per book or folder.
+10. Copy and paste the title for each document at the top of the transcription.  For example,
 [D9037AAA], Letter from Sherburne Blake Eaton to Thomas Alva Edison, May 27th, 1890
 Note: Do not include this in the Scripto  Transcription.
-11)  	Separate one transcription from another by typing approximately half a line of some obvious mark such as  ************** or ###########.
+11. Separate one transcription from another by typing approximately half a line of some obvious mark such as  ************** or ###########.
 
-Transcription Rules:
-12) 	Generally, type what you see, including incorrect grammar and spelling.  The exception is something that is obviously just a typing mistake ("Ediosn" for "Edison”) --- in those cases, fix it. 
+## Transcription Rules:
+
+12. Generally, type what you see, including incorrect grammar and spelling.  The exception is something that is obviously just a typing mistake ("Ediosn" for "Edison”) --- in those cases, fix it. 
 13) 	If there is letterhead, note it (example:  "letterhead of Edison General Electric").  Similarly, note if it's written on telegram form ("on Western Union telegram form").
 14)  	Type what you see from top to bottom.  All text is flush left.
 15)  	Other notes about the disposition of a document (typically "Answered" or "Ans" are less important but still useful to have.
