@@ -16,15 +16,56 @@ Digital exhibits created by Thomas A. Edison Papers are intended for a public au
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-f74688a3-7fff-2b09-e641-a7597de02b5b"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Type | Tool or Format
+Type | Tool or Format</b>
 -- | --
 Geographical | Knight Lab Storymap Embed
 Chronological | Knight Lab Timeline Embed
 Topical or Narrative | Juncture Visual Essay OR Website/page based using exhibit content template
 
-</div><br /><br /></b>
+</div><br /><br />
 
+***
 
+## Creator Guidelines
+
+### Storymaps
+
+Get access to the TAEP interns Gmail account from Paul.
+
+Create your storymap 
+
+How-To - Simple Knight Labs Storymaps Tutorial: https://www.gilderlehrman.org/sites/default/files/inline-pdfs/storymapjs_tutorial.pdf
+
+Make a copy of the [TAEP Exhibit Information document](https://docs.google.com/spreadsheets/d/1WZfpkx6ecolIhTAhmV2OkVV8taiBtVCRPknpU6iKfwA/edit#gid=0), share with Paul and update as exhibit is developed.
+
+### Timelines
+
+All timeline spreadsheets should be created and saved within the timeline spreadsheets folder. Please see Paul for folder access.
+When you have access, duplicate any existing timeline in the timeline folder.
+
+Rename your new spreadsheet file.
+
+The first slide row can contain either only a title and a media file for a single column layout, or a title, media file and description for a two column layout.
+
+Create your timeline spreadsheet 
+
+How-To - Simple Knight Labs Timeline Tutorial: https://www.youtube.com/watch?v=EiAn89u0D7M
+
+Make a copy of the [TAEP Exhibit Information document](https://docs.google.com/spreadsheets/d/1WZfpkx6ecolIhTAhmV2OkVV8taiBtVCRPknpU6iKfwA/edit#gid=0), share with Paul and update as exhibit is developed.
+
+Customized Instructions Creating Embed Code for TAEP Timeline Exhibits
+
+1. Copy the spreadsheet URL
+2. Go to:[ https://timeline.knightlab.com/#make](https://timeline.knightlab.com/#make)
+3. Scroll to Step 3 “Generate your timeline”
+4. Copy the spreadsheet URL
+5. Leave the default width (100%) and height (650px) settings 
+6. In the optional settings box, click “show”
+7. Change the font setting to “Lustria & Lato”
+8. Adjust zoom level if needed
+9. Scroll to step 4 and click “Preview” to apply settings
+10. Review the timeline
+11. Copy and paste the embed code into your TAEP Exhibit Information Document
 
 ## Juncture Visual Essays
 
