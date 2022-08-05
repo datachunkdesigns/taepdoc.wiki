@@ -1,0 +1,1 @@
+Omeka-S Managers Website Manual
