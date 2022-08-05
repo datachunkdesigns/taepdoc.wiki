@@ -1,1 +1,1 @@
-List all dublincore fields and their descriptions
+List all dublincore (and other?) fields and their descriptions or separate into two pages?
