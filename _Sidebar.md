@@ -1,6 +1,6 @@
 # Exhibits
 ### Digital Exhibit Creation Guide
-#### Juncture Visual Essays
+Juncture Visual Essays
 #### Storymaps
 #### Timelines
 #### Website Based Exhibits
