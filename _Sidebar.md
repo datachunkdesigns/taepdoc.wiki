@@ -1,17 +1,4 @@
-## Exhibits
-### Juncture Visual Essays
-### Storymaps
-### Timelines
-### Website Based Exhibits
 
-***
-
-## Transcription
-### [Transcription Guidelines](https://github.com/datachunkdesigns/taepdoc/wiki/Transcription-Guidelines)
-### Scripto Administration Guide
-### Scripto User Guide
-
-***
 
 ## Metadata
 ### Dublin Core
