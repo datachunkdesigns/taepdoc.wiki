@@ -1,25 +1,25 @@
-#Exhibits
-##Digital Exhibit Creation Guide
-###Juncture Visual Essays
-###Storymaps
-###Timelines
-###Website Based Exhibits
+# Exhibits
+## Digital Exhibit Creation Guide
+### Juncture Visual Essays
+### Storymaps
+### Timelines
+### Website Based Exhibits
 
 # Transcription
 ## Transcription Guidelines
 ## Scripto Administration Guide
 ## Scripto User Guide
 
-#Metadata
-##Dublin Core
-##Other
-##Importation by CSV/TSV
+# Metadata
+## Dublin Core
+## Other
+## Importation by CSV/TSV
 
-#Omeka-S
-##Managers Website Manual
-###Section 1
-###Section 2
-###Section 3
+# Omeka-S
+## Managers Website Manual
+### Section 1
+### Section 2
+### Section 3
 
 # Website
 ## Accessibility Guidelines
