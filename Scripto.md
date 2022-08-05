@@ -7,7 +7,7 @@
 
 # User Guide: Adding & Editing Transcriptions
 
-## LOGGING IN
+## Logging In
 
 1. To connect to the EP transcription project dashboard, log in to your wikimedia account. (NOTE: If you haven’t yet created a wiki account, please set one up following these steps.) [NEED LINK TO SEPARATE GUIDE/PAGE HERE]
 
@@ -18,7 +18,7 @@
 ***
 
 
-## ADDING A NEW TRANSCRIPTION
+## Adding a New Transcription
 
 1.Projects will appear as they are added to the transcription dashboard. If your project is not listed, please contact Paul to have it configured. 
 
@@ -30,7 +30,6 @@ Item name
 Date of last transcription, if application
 Status (New, In Process, Completed)
 Approved media
-
 
 3. Click on the item name to view all item metadata.
 
@@ -46,7 +45,7 @@ Scan the transcription for errors, including punctuation and make any edits need
 
 ***
 
-## TRANSCRIPTION FORMATTING & REVIEW NOTES
+## Transcription Formatting & Review Notes
 
 Note: Long handwritten letters and financial documents might become abstracts instead of full transcriptions [NICOLE REMOVE THIS NOTE BEFORE SHARING ON 3/9 - In the meantime, figure out whether we can use scripto to associate/connect the abstract process]
 
@@ -60,7 +59,7 @@ Enclosures: Enclosure markings???
 
 Other item types: to be added
 
-## WIKI TAGS & FORMATTING
+## Wiki Tags & Formatting
 
 These are some of the wiki tags that you may need to use:
 
