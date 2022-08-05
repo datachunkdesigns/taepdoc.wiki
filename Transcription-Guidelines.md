@@ -1,1 +1,147 @@
 Transcription guidelines
+
+LOGGING IN
+
+
+1. To connect to the EP transcription project dashboard, log in to your wikimedia account.
+
+
+NOTE: If you haven’t yet created a wiki account, please set one up following these steps. [LINK TO SEPARATE GUIDE]
+
+2. Once you are logged into your Wiki account, go to the Edison Papers Scripto project dashboard, you should now be logged in:
+ https://edisondigital.rutgers.edu/scripto/project 
+
+
+ADDING A NEW TRANSCRIPTION
+
+1.Projects will appear as they are added to the transcription dashboard. If your project is not listed, please contact Paul to have it configured. 
+
+
+2. Choose the collection you are working on to access the items in the collection.  
+
+
+
+Information that appears on each item includes:
+
+Item name
+Date of last transcription, if application
+Status (New, In Process, Completed)
+Approved media
+
+
+
+
+
+
+
+
+3. Click on the item name to view all item metadata.
+
+
+
+
+To begin transcribing or to update a transcription that is in process or completed, click the “Transcribe” link. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+NOTE: If there are more than one pages in the item, each page will have a separate media item and transcription.
+
+
+
+This is what you see after you click Transcribe on a new item:
+
+4. Copy and paste your transcription draft from your word document.
+
+
+
+
+Scan the transcription for errors, including punctuation and make any edits needed, as well as add any wiki tags for styling configuration. 
+
+
+
+
+
+
+TRANSCRIPTION FORMATTING & REVIEW NOTES
+
+Note: Long handwritten letters and financial documents might become abstracts instead of full transcriptions [NICOLE REMOVE THIS NOTE BEFORE SHARING ON 3/9 - In the meantime, figure out whether we can use scripto to associate/connect the abstract process]
+
+Letterbooks:
+No indent formatting. All 
+Check for header punctuation
+Check for “M.” initial
+Check for faded signatures
+Check that page markings and 2nd page headers are not included
+Enclosures: Enclosure markings???
+
+Other item types: to be added
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+WIKI TAGS & FORMATTING
+
+These are some of the wiki tags that you may need to use:
+
+"#" - Numbered lists. 
+
+EXAMPLE
+
+"#" There is a small piece of flange.
+"#" S small blow hole in other flange.
+"#" The core of shaft seat for regulating valve is half an inch out of centre.
+
+
+<blockquote>
+TEXT
+</blockquote> 
+
+Adds style formatting for quotes
+
+EXAMPLE
+<blockquote>
+“My impression of the enclosed [your letter] is that he has no claim in the least. He agreed to furnish certain pictures of the Edison Display for use in Official Album Etc., but dilly-dallied so long, went off to Manchester and elsewhere, leaving the work in the lurch, [illegible, hole in paper] the samples furnished were not as agreed, and I countermanded the order…
+</blockquote>
+
+"<nowiki />"
+Removes wiki formatting on a single line
+
+EXAMPLE
+to use the # symbol as a text character and not to indicate a numbered list
+<nowiki />#123 Main St.
+
+6. You can make notes in the  “Summarize your changes” field, if needed.
+
+7. If your transcription is complete, mark the complete checkbox at the top of the page and then click save.
+
+If your transcription is not complete, do not mark the complete checkbox at the top off the page when you save. The item will be marked “In Progress”
+
+EDITING A TRANSCRIPTION
+
+Open any item that is in process or completed and click Transcribe. From here you can edit, leave notes in the “summarize your changes” field, and save your progress, marking complete only if the transcription is ready for a final review. 
+
+
+
+
