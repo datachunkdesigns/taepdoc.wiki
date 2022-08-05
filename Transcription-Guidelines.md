@@ -5,19 +5,20 @@ Asking questions is essential to learning this or any complex task.  We expect a
 Rules of thumb:
 1. Basically, try to type what's on the page, according to guidelines below.
 2. Take a minute to read through & correct each transcription before going to the next one.  Remember that most of these documents were created by literate people and they generally make sense.  If they don’t, something is probably wrong.
-3.  	This work can be hard on eyes and hands, so remember to take breaks---walk away from the screen for a few minutes every hour or so.
-Opening Folders and Documents:
-4.  	Go to the Digital Edition main page:  edisondigital.rutgers.edu
-5.  	Enter the book or folder identifier into the search bar at top.
-6.  	When results appear, they are arranged by document identifier in ascending order.
-7.  	Clicking on each document will open it. 
-8.  	In a document, scroll down to the viewer pane.  Use the control at upper left to enlarge or rotate image.  To move through the image, grab it in the viewer or slide the view frame through the thumbnail image.   You can also see individual documents in the legacy edition: http://edison.rutgers.edu/singldoc.htm.
- 
+3. This work can be hard on eyes and hands, so remember to take breaks---walk away from the screen for a few minutes every hour or so.
 
+Opening Folders and Documents:
+
+4. Go to the Digital Edition main page:  edisondigital.rutgers.edu
+5. Enter the book or folder identifier into the search bar at top.
+6. When results appear, they are arranged by document identifier in ascending order.
+7. Clicking on each document will open it. 
+8. In a document, scroll down to the viewer pane.  Use the control at upper left to enlarge or rotate image.  To move through the image, grab it in the viewer or slide the view frame through the thumbnail image.   You can also see individual documents in the legacy edition: http://edison.rutgers.edu/singldoc.htm.
 
 Starting the Transcription (Word Documents Only):
-9)  	Create a Word document (or open an existing one) and save it as "Folder.FolderName_YourName" (example:  D9014.Family_Louie).  One file per book or folder.
-10) 	 Copy and paste the title for each document at the top of the transcription.  For example,
+
+9) Create a Word document (or open an existing one) and save it as "Folder.FolderName_YourName" (example:  D9014.Family_Louie).  One file per book or folder.
+10) Copy and paste the title for each document at the top of the transcription.  For example,
 [D9037AAA], Letter from Sherburne Blake Eaton to Thomas Alva Edison, May 27th, 1890
 Note: Do not include this in the Scripto  Transcription.
 11)  	Separate one transcription from another by typing approximately half a line of some obvious mark such as  ************** or ###########.
