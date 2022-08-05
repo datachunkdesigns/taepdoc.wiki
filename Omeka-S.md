@@ -27,6 +27,16 @@ Item sets | Folders, targets, collections | A group of Omeka-S items
 
 </div></b>
 
+The basic pattern of a digital library is a group of items organized into collections (aka item sets). When this pattern gets translated to archives, the use of item sets becomes more fluid and less clear. And though it is possible to build structured hierarchies using item sets, that is not the default behavior of item sets, so it requires extra thought and configuration to use in this way.
+
+Omeka-S term | TAEP term | Format / note
+-- | -- | --
+Resources |   | An Omeka-S item
+Site |   | A website that presents a subset of all the items (“resources”) loaded into the Omeka-S system
+
+In order for a particular item to show up on a particular site, the record must be public, and must be classified in a way that matches the search filter that is set for a particular site in Omeka-S. For example, the filter might be &ldquo;all items that have Resource Class = Text&rdquo;, as in the screenshot above.For more information about sites, see Managing Sites.
+
+
 ***
 
 ## Introduction to Admin Dashboard 
