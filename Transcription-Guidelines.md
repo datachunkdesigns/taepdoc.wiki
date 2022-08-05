@@ -3,8 +3,8 @@ Document transcriptions are the building blocks of much of the editorial work at
 Asking questions is essential to learning this or any complex task.  We expect and encourage you to ask questions---even repeat ones.
 
 Rules of thumb:
-1.  	Basically, try to type what's on the page, according to guidelines below.
-2.  	Take a minute to read through & correct each transcription before going to the next one.  Remember that most of these documents were created by literate people and they generally make sense.  If they don’t, something is probably wrong.
+1. Basically, try to type what's on the page, according to guidelines below.
+2. Take a minute to read through & correct each transcription before going to the next one.  Remember that most of these documents were created by literate people and they generally make sense.  If they don’t, something is probably wrong.
 3.  	This work can be hard on eyes and hands, so remember to take breaks---walk away from the screen for a few minutes every hour or so.
 Opening Folders and Documents:
 4.  	Go to the Digital Edition main page:  edisondigital.rutgers.edu
