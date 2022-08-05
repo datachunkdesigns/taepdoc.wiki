@@ -1,4 +1,12 @@
-#User Guide 
+# Administrator Guide
+
+## Getting Started 
+
+## Setting up a New Project
+
+
+# User Guide: Adding & Editing Transcriptions
+
 ## LOGGING IN
 
 1. To connect to the EP transcription project dashboard, log in to your wikimedia account. (NOTE: If you haven’t yet created a wiki account, please set one up following these steps.) [NEED LINK TO SEPARATE GUIDE/PAGE HERE]
@@ -10,7 +18,7 @@
 ***
 
 
-# ADDING A NEW TRANSCRIPTION
+## ADDING A NEW TRANSCRIPTION
 
 1.Projects will appear as they are added to the transcription dashboard. If your project is not listed, please contact Paul to have it configured. 
 
@@ -38,7 +46,7 @@ Scan the transcription for errors, including punctuation and make any edits need
 
 ***
 
-# TRANSCRIPTION FORMATTING & REVIEW NOTES
+## TRANSCRIPTION FORMATTING & REVIEW NOTES
 
 Note: Long handwritten letters and financial documents might become abstracts instead of full transcriptions [NICOLE REMOVE THIS NOTE BEFORE SHARING ON 3/9 - In the meantime, figure out whether we can use scripto to associate/connect the abstract process]
 
@@ -52,7 +60,7 @@ Enclosures: Enclosure markings???
 
 Other item types: to be added
 
-# WIKI TAGS & FORMATTING
+## WIKI TAGS & FORMATTING
 
 These are some of the wiki tags that you may need to use:
 
@@ -65,18 +73,18 @@ EXAMPLE
 "#" The core of shaft seat for regulating valve is half an inch out of centre.
 
 
-"<blockquote>"
+<nowiki />"<blockquote>"
 TEXT
-"</blockquote>"
+<nowiki />"</blockquote>"
 
 Adds style formatting for quotes
 
 EXAMPLE
-"<blockquote>"
+<nowiki />"<blockquote>"
 “My impression of the enclosed [your letter] is that he has no claim in the least. He agreed to furnish certain pictures of the Edison Display for use in Official Album Etc., but dilly-dallied so long, went off to Manchester and elsewhere, leaving the work in the lurch, [illegible, hole in paper] the samples furnished were not as agreed, and I countermanded the order…
-"</blockquote>"
+<nowiki />"</blockquote>"
 
-"<nowiki />"
+<nowiki />"<nowiki />"
 Removes wiki formatting on a single line
 
 EXAMPLE
@@ -91,19 +99,12 @@ If your transcription is not complete, do not mark the complete checkbox at the 
 
 ***
 
-# EDITING A TRANSCRIPTION
+## EDITING A TRANSCRIPTION
 
 Open any item that is in process or completed and click Transcribe. From here you can edit, leave notes in the “summarize your changes” field, and save your progress, marking complete only if the transcription is ready for a final review. 
 
 
 
-
-
-
-
-
-
-Project Setup
 
 Transcription
 
