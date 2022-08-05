@@ -6,7 +6,7 @@
 ### Website Based Exhibits
 
 # Transcription
-## Transcription Guidelines
+## [Transcription Guidelines](https://github.com/datachunkdesigns/taepdoc/wiki/Transcription-Guidelines)
 ## Scripto Administration Guide
 ## Scripto User Guide
 
