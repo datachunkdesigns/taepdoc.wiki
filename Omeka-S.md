@@ -18,7 +18,14 @@ The Edison Papers uses Omeka-S to create a centralized digital library of all it
 
 Within Omeka-S, an item is a record that contains metadata as well as associated media, most commonly JPG and PDF files.  Item sets at their core are the same as an item - a metadata record. In this case however, the metadata record describes the “set” or “collection”, and you associate one or multiple items with the item set.
 
-`<table><tr><td>Omeka-S Term</td><td>TAEP Term</td><td>Format/Note</td></tr></table>`
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-d9293b25-7fff-7474-7d2f-16a4db7944d8"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Omeka-S term | TAEP term | Format / note
+-- | -- | --
+Items | Documents and “books” of various types | JPG
+Item sets | Folders, targets, collections | A group of Omeka-S items
+
+</div></b>
 
 ***
 
