@@ -1,1 +1,9 @@
-List all dublincore (and other?) fields and their descriptions or separate into two pages?
+# Dublin Core
+
+***
+
+# Other Metadata Fields
+
+***
+
+Importing Metadata via CSV/TSV
