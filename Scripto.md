@@ -2,7 +2,20 @@
 
 ## Getting Started 
 
-## Setting up a New Project
+## Adding a New Project
+
+ACCOUNT NEED: Omeka 
+PERMISSIONS: Global Administrator or Site Administrator
+
+If you do not have access and need to have a project added, please notify Paul Israel of the Item Set you want set up as a Scripto project.
+NOTE: Only item sets with media should be created as Scripto projects.
+
+If you are an Omeka Global or Site Administrator, you can add new projects from the Scripto Admin Dashboard. Access this from your Omeka Dashboard, click on last sidebar menu item → “Scripto”. 
+
+Project must be set to public for access by Scripto users who are not Omeka administrators.
+
+Additional documentation on Scripto Admin Dashboard:
+https://omeka.org/s/docs/user-manual/modules/scripto/#scripto-admin-dashboard
 
 
 # User Guide: Adding & Editing Transcriptions
