@@ -1,12 +1,12 @@
 ## Omeka-S Manager Description 
 
-e.g. Digital Humanities Specialist
-e.g. Metadata Manager
+> e.g. Digital Humanities Specialist
+> e.g. Metadata Manager
 
-What tasks does the manager do?
-What prior knowledge should they have?
+> What tasks does the manager do?
+> What prior knowledge should they have?
 
-10/1 Looking for prior emails with Joan’s job description
+> 10/1 Looking for prior emails with Joan’s job description
 
 ***
 
