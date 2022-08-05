@@ -14,9 +14,9 @@
 ***
 
 ## Metadata
-## Dublin Core
-## Other
-## Importation by CSV/TSV
+### Dublin Core
+### Other
+### Importation by CSV/TSV
 
 ***
 
