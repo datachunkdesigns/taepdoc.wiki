@@ -98,15 +98,14 @@ If your transcription is not complete, do not mark the complete checkbox at the 
 
 ***
 
-## EDITING A TRANSCRIPTION
+## Editing a Transcription
 
 Open any item that is in process or completed and click Transcribe. From here you can edit, leave notes in the “summarize your changes” field, and save your progress, marking complete only if the transcription is ready for a final review. 
 
+***
 
+## Reviewing Projects/Transcriptions
 
+***
 
-Transcription
-
-Review
-
-Import
+## Importing a Project
