@@ -1,9 +1,9 @@
 # Exhibits
-## Digital Exhibit Creation Guide
-### Juncture Visual Essays
-### Storymaps
-### Timelines
-### Website Based Exhibits
+### Digital Exhibit Creation Guide
+#### Juncture Visual Essays
+#### Storymaps
+#### Timelines
+#### Website Based Exhibits
 
 # Transcription
 ## [Transcription Guidelines](https://github.com/datachunkdesigns/taepdoc/wiki/Transcription-Guidelines)
