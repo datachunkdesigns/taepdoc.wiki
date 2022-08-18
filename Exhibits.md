@@ -27,12 +27,14 @@ Topical or Narrative | Juncture Visual Essay OR Website/page based using exhibit
 ## Creator Guidelines ##
 
 ### Storymaps ###
-All
-1. Get access to the TAEP interns Gmail account from Paul.
 
-2. Create your storymap 
+Storymaps are used for geographical exhibits. 
 
-> How-To - Simple Knight Labs Storymaps Tutorial: https://www.gilderlehrman.org/sites/default/files/inline-pdfs/storymapjs_tutorial.pdf
+1. Get access to the TAEP interns Gmail account from Paul and use this account to login to Knight Labs.
+
+2. Create your Storymap 
+
+> > How-To - Simple Knight Labs Storymaps Tutorial: https://www.gilderlehrman.org/sites/default/files/inline-pdfs/storymapjs_tutorial.pdf
 
 3. Make a copy of the [TAEP Exhibit Information document](https://docs.google.com/spreadsheets/d/1WZfpkx6ecolIhTAhmV2OkVV8taiBtVCRPknpU6iKfwA/edit#gid=0), share with Paul and update as exhibit is developed.
 
