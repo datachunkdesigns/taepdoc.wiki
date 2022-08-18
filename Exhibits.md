@@ -34,26 +34,27 @@ Storymaps are used for geographical exhibits.
 
 2. Create your Storymap 
 
-> > How-To - Simple Knight Labs Storymaps Tutorial: https://www.gilderlehrman.org/sites/default/files/inline-pdfs/storymapjs_tutorial.pdf
+> **How-To - Simple Knight Labs Storymaps Tutorial**: https://www.gilderlehrman.org/sites/default/files/inline-pdfs/storymapjs_tutorial.pdf
 
-3. Make a copy of the [TAEP Exhibit Information document](https://docs.google.com/spreadsheets/d/1WZfpkx6ecolIhTAhmV2OkVV8taiBtVCRPknpU6iKfwA/edit#gid=0), share with Paul and update as exhibit is developed.
+3. Make a copy of the [TAEP Exhibit Information document](https://docs.google.com/spreadsheets/d/1WZfpkx6ecolIhTAhmV2OkVV8taiBtVCRPknpU6iKfwA/edit#gid=0), share with Paul and update as exhibit is developed. This will be used to create the content on the website page your Storymap will be embedded on.
 
 ***
 
 ### Timelines
 
-All timeline spreadsheets should be created and saved within the timeline spreadsheets folder. Please see Paul for folder access.
-When you have access, duplicate any existing timeline in the timeline folder.
+Timelines can be used for chronological exhibits or exhibit elements and can be be embedded on a website page-based exhibit or a Juncture Visual Essay.
 
-Rename your new spreadsheet file.
+All timeline spreadsheets should be created and saved within the TAEP timeline spreadsheets folder on Google Drive. Please see Paul for folder access if needed. When you have access, duplicate any existing timeline in the timeline folder and follow these instructions to create your timeline exhibit:
 
-The first slide row can contain either only a title and a media file for a single column layout, or a title, media file and description for a two column layout.
+1. Rename your new spreadsheet file.
 
-Create your timeline spreadsheet 
+2. The first slide row can contain either only a title and a media file for a single column layout, or a title, media file and description for a two column layout.
 
-How-To - Simple Knight Labs Timeline Tutorial: https://www.youtube.com/watch?v=EiAn89u0D7M
+3. Create your timeline spreadsheet 
 
-Make a copy of the [TAEP Exhibit Information document](https://docs.google.com/spreadsheets/d/1WZfpkx6ecolIhTAhmV2OkVV8taiBtVCRPknpU6iKfwA/edit#gid=0), share with Paul and update as exhibit is developed.
+> **How-To - Simple Knight Labs Timeline Tutorial**: https://www.youtube.com/watch?v=EiAn89u0D7M
+
+4. Make a copy of the [TAEP Exhibit Information document](https://docs.google.com/spreadsheets/d/1WZfpkx6ecolIhTAhmV2OkVV8taiBtVCRPknpU6iKfwA/edit#gid=0), share with Paul and update as exhibit is developed.
 
 Customized Instructions Creating Embed Code for TAEP Timeline Exhibits
 
