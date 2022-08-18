@@ -31,7 +31,8 @@ All
 1. Get access to the TAEP interns Gmail account from Paul.
 
 2. Create your storymap 
-How-To - Simple Knight Labs Storymaps Tutorial: https://www.gilderlehrman.org/sites/default/files/inline-pdfs/storymapjs_tutorial.pdf
+
+> How-To - Simple Knight Labs Storymaps Tutorial: https://www.gilderlehrman.org/sites/default/files/inline-pdfs/storymapjs_tutorial.pdf
 
 3. Make a copy of the [TAEP Exhibit Information document](https://docs.google.com/spreadsheets/d/1WZfpkx6ecolIhTAhmV2OkVV8taiBtVCRPknpU6iKfwA/edit#gid=0), share with Paul and update as exhibit is developed.
 
