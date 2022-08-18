@@ -95,16 +95,16 @@ _Instructions coming soon_
 
 ***
 
-##Integration Onto TAEP Website
+## Integration Onto TAEP Website
 
-###For Exhibit Creators: Preparing Your Exhibit Data
-
-_Instructions coming soon_
-
-###For Website Administrators: Setting Up an Exhibit
+### For Exhibit Creators: Preparing Your Exhibit Data
 
 _Instructions coming soon_
 
-###For Website Administrators: Accessibility Guidelines & Review Process
+### For Website Administrators: Setting Up an Exhibit
+
+_Instructions coming soon_
+
+### For Website Administrators: Accessibility Guidelines & Review Process
 
 _Instructions coming soon_
