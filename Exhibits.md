@@ -30,7 +30,7 @@ Topical or Narrative | Juncture Visual Essay OR Website/page based using exhibit
 
 ### Storymaps
 
-1. Get access to the TAEP interns Gmail account from Paul.
+1. Get access to the TAEP interns Gmail account from Paul.********
 
 2. Create your storymap 
 How-To - Simple Knight Labs Storymaps Tutorial: https://www.gilderlehrman.org/sites/default/files/inline-pdfs/storymapjs_tutorial.pdf
