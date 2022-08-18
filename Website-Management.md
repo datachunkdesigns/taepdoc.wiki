@@ -1,6 +1,9 @@
 
 # Accessibility Guidelines
 
+
+
 # Joomla! Support and Trainings:
 
-[LINK TO SAS PRE-RECORDED TRAININGS]
+* [View SAS Training Videos](https://sasit.rutgers.edu/itservices/training/training-videos)
+* [Live webinar training schedule](https://sasit.rutgers.edu/workshops)
