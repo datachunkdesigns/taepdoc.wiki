@@ -1,7 +1,7 @@
 
 # Accessibility Guidelines
 
-
+_Instructions coming soon_
 
 # Joomla! Support and Trainings:
 
