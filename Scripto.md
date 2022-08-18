@@ -34,7 +34,7 @@ https://omeka.org/s/docs/user-manual/modules/scripto/#scripto-admin-dashboard
 
 ## Adding a New Transcription
 
-1.Projects will appear as they are added to the transcription dashboard. If your project is not listed, please contact Paul to have it configured. 
+1. Projects will appear as they are added to the transcription dashboard. If your project is not listed, please contact Paul to have it configured. 
 
 2. Choose the collection you are working on to access the items in the collection.  
 
