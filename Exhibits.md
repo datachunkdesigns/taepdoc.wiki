@@ -56,24 +56,39 @@ All timeline spreadsheets should be created and saved within the TAEP timeline s
 
 4. Make a copy of the [TAEP Exhibit Information document](https://docs.google.com/spreadsheets/d/1WZfpkx6ecolIhTAhmV2OkVV8taiBtVCRPknpU6iKfwA/edit#gid=0), share with Paul and update as exhibit is developed.
 
-Customized Instructions Creating Embed Code for TAEP Timeline Exhibits
 
-1. Copy the spreadsheet URL
-2. Go to:[ https://timeline.knightlab.com/#make](https://timeline.knightlab.com/#make)
-3. Scroll to Step 3 “Generate your timeline”
-4. Copy the spreadsheet URL
-5. Leave the default width (100%) and height (650px) settings 
-6. In the optional settings box, click “show”
-7. Change the font setting to “Lustria & Lato”
-8. Adjust zoom level if needed
-9. Scroll to step 4 and click “Preview” to apply settings
-10. Review the timeline
-11. Copy and paste the embed code into your TAEP Exhibit Information Document
+**Create Embed Code for TAEP Timeline Exhibits**
+
+1. Copy the spreadsheet URL.
+
+2. Go to: [https://timeline.knightlab.com/#make](https://timeline.knightlab.com/#make).
+
+3. Scroll to Step 3 “Generate your timeline”.
+
+4. Copy the spreadsheet URL.
+
+5. Leave the default width (100%) and height (650px) settings. 
+
+6. In the optional settings box, click “show”.
+
+7. Change the font setting to “Lustria & Lato”.
+
+8. Adjust zoom level if needed.
+
+9. Scroll to step 4 and click “Preview” to apply settings.
+
+10. Review the timeline.
+
+11. Copy and paste the embed code into your TAEP Exhibit Information Document.
 
 ***
 
 ### Juncture Visual Essays
 
+_Instructions coming soon_
+
 ***
 
-### Website based exhibits
+### Website Based Exhibits
+
+_Instructions coming soon_
