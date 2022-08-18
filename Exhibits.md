@@ -24,9 +24,9 @@ Topical or Narrative | Juncture Visual Essay OR Website/page based using exhibit
 
 </div><br /><br />
 
-## Creator Guidelines
+## Creator Guidelines ##
 
-### Storymaps 
+### Storymaps ###
 
 1. Get access to the TAEP interns Gmail account from Paul.
 
