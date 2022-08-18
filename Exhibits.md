@@ -12,7 +12,7 @@ _**What is the intended audience of Thomas A. Edison Papers’ digital exhibits?
 
 Digital exhibits created by Thomas A. Edison Papers are intended for a public audience. In addition, they may be designed and created for educational purposes or as a resource for public school educators.
 
-## Exhibit Types
+## Exhibit Types ##
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-f74688a3-7fff-2b09-e641-a7597de02b5b"><div dir="ltr" style="margin-left:0pt;" align="left">
 
