@@ -61,7 +61,7 @@
 * [Cylinder recording & reproducing apparatus](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Cylinder%20recording%20%26%20reproducing%20apparatus)
 * [Cylinder recordings](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Cylinder%20recordings)
 
-**D
+**D**
 
 * [Deaths and funerals](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Deaths%20and%20funerals)
 * [Dictating machines](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Dictating%20machines)
