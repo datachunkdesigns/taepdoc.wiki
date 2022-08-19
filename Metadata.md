@@ -8,7 +8,6 @@
 
 # Subject List
 
-
 * <a href="https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Accidents%2C%20fires%2C%20explosions" target="_blank">Accidents, fires, explosions</a>
 * [Acoustic telegraphy](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Acoustic%20telegraphy)
 * [Agriculture](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Agriculture)
