@@ -64,12 +64,12 @@ Scan the transcription for errors, including punctuation and make any edits need
 Note: Long handwritten letters and financial documents might become abstracts instead of full transcriptions [NICOLE REMOVE THIS NOTE BEFORE SHARING ON 3/9 - In the meantime, figure out whether we can use scripto to associate/connect the abstract process]
 
 Letterbooks:
-No indent formatting. All 
-Check for header punctuation
-Check for “M.” initial
-Check for faded signatures
-Check that page markings and 2nd page headers are not included
-Enclosures: Enclosure markings???
+* No indent formatting. 
+* Check for header punctuation
+* Check for “M.” initial
+* Check for faded signatures
+* Check that page markings and 2nd page headers are not included
+* Enclosures: Enclosure markings???
 
 Other item types: to be added
 
@@ -81,10 +81,15 @@ These are some of the wiki tags that you may need to use:
 
 EXAMPLE
 
-"#" There is a small piece of flange.
-"#" S small blow hole in other flange.
-"#" The core of shaft seat for regulating valve is half an inch out of centre.
+> "#" There is a small piece of flange.
+> "#" S small blow hole in other flange.
+> "#" The core of shaft seat for regulating valve is half an inch out of centre.
 
+will appear as:
+
+1. There is a small piece of flange.
+2. S small blow hole in other flange.
+3. The core of shaft seat for regulating valve is half an inch out of centre.
 
 <nowiki />"<blockquote>"
 TEXT
