@@ -55,7 +55,14 @@ This is what you see after you click Transcribe on a new item:
 
 4. Copy and paste your transcription draft from your word document.
 
-Scan the transcription for errors, including punctuation and make any edits needed, as well as add any wiki tags for styling configuration. 
+5. Scan the transcription for errors, including punctuation and make any edits needed, as well as add any wiki tags for styling configuration. 
+
+
+6. You can make notes in the  “Summarize your changes” field, if needed.
+
+7. If your transcription is complete, mark the complete checkbox at the top of the page and then click save.
+
+NOTE: If your transcription is not complete, do not mark the complete checkbox at the top off the page when you save. The item will be marked “In Progress”.
 
 ***
 
@@ -107,18 +114,14 @@ EXAMPLE
 “My impression of the enclosed [your letter] is that he has no claim in the least. He agreed to furnish certain pictures of the Edison Display for use in Official Album Etc., but dilly-dallied so long, went off to Manchester and elsewhere, leaving the work in the lurch, [illegible, hole in paper] the samples furnished were not as agreed, and I countermanded the order…
 <nowiki />"</blockquote>"
 
-<nowiki />"<nowiki />"
+`"<nowiki />"`
+
 Removes wiki formatting on a single line
 
 EXAMPLE
 to use the "#" symbol as a text character and not to indicate a numbered list
-<nowiki />#123 Main St.
 
-6. You can make notes in the  “Summarize your changes” field, if needed.
-
-7. If your transcription is complete, mark the complete checkbox at the top of the page and then click save.
-
-If your transcription is not complete, do not mark the complete checkbox at the top off the page when you save. The item will be marked “In Progress”
+`<nowiki />#123 Main St.`
 
 ***
 
