@@ -8,12 +8,17 @@
 
 # Subject List
 
-[A](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
 [Accidents, fires, explosions](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Accidents%2C%20fires%2C%20explosions)
+
 [Acoustic telegraphy](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Acoustic%20telegraphy)
+
 [Agriculture](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Agriculture)
+
 [Alternating current](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Alternating%20current)
+
 [Anti-trust litigation](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Anti-trust%20litigation)
+
 [Arc lighting](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Arc%20lighting)
 [Archaelogy](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Archaelogy)
 [Architecture](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Architecture)
