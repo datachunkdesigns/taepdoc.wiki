@@ -85,8 +85,8 @@ All timeline spreadsheets should be created and saved within the TAEP timeline s
 
 ### Juncture Visual Essays
 
-_Instructions coming soon_
-
+[_Juncture Wiki_
+](https://github.com/JSTOR-Labs/juncture/wiki)
 ***
 
 ### Website Based Exhibits
