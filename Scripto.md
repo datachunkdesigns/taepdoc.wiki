@@ -93,7 +93,10 @@ will appear as:
 2. S small blow hole in other flange.
 3. The core of shaft seat for regulating valve is half an inch out of centre.
 
-<nowiki />"<blockquote>"
+
+***
+
+`"<blockquote>"`
 TEXT
 <nowiki />"</blockquote>"
 
