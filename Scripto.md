@@ -57,7 +57,6 @@ This is what you see after you click Transcribe on a new item:
 
 5. Scan the transcription for errors, including punctuation and make any edits needed, as well as add any wiki tags for styling configuration. 
 
-
 6. You can make notes in the  “Summarize your changes” field, if needed.
 
 7. If your transcription is complete, mark the complete checkbox at the top of the page and then click save.
@@ -71,7 +70,7 @@ NOTE: If your transcription is not complete, do not mark the complete checkbox a
 Note: Long handwritten letters and financial documents might become abstracts instead of full transcriptions [NICOLE REMOVE THIS NOTE BEFORE SHARING ON 3/9 - In the meantime, figure out whether we can use scripto to associate/connect the abstract process]
 
 Letterbooks:
-* No indent formatting. 
+* No indent formatting
 * Check for header punctuation
 * Check for “M.” initial
 * Check for faded signatures
@@ -103,18 +102,16 @@ will appear as:
 
 ***
 
-`"<blockquote>"`
-TEXT
-<nowiki />"</blockquote>"
+`<blockquote>`
 
-Adds style formatting for quotes. This will appear as
+Adds style formatting for quotes. 
+
 EXAMPLE
 
-`<nowiki />"<blockquote>"`
+`<blockquote>`
 `“My impression of the enclosed [your letter] is that he has no claim in the least. He agreed to furnish certain pictures of the Edison Display for use in Official Album Etc., but dilly-dallied so long, went off to Manchester and elsewhere, leaving the work in the lurch, [illegible, hole in paper] the samples furnished were not as agreed, and I countermanded the order…`
-`<nowiki />"</blockquote>"`
 
-Will appear as:
+will appear as:
 
 > My impression of the enclosed [your letter] is that he has no claim in the least. He agreed to furnish certain pictures of the Edison Display for use in Official Album Etc., but dilly-dallied so long, went off to Manchester and elsewhere, leaving the work in the lurch, [illegible, hole in paper] the samples furnished were not as agreed, and I countermanded the order
 
