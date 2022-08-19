@@ -8,6 +8,8 @@
 
 # Subject List
 
+**A**
+
 * <a href="https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Accidents%2C%20fires%2C%20explosions" target="_blank">Accidents, fires, explosions</a>
 * [Acoustic telegraphy](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Acoustic%20telegraphy)
 * [Agriculture](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Agriculture)
@@ -29,7 +31,9 @@
 * [Banking and bankers](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Banking%20and%20bankers)
 * [Biology](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Biology)
 * [Briquettes and bricker machinery](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Briquettes%20and%20bricker%20machinery)
-* [C](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**C**
+
 * [Cables, feeders, and other exterior elements](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Cables%2C%20feeders%2C%20and%20other%20exterior%20elements)
 * [Calculating machines](https://edisondigital.rutgers.edu/item/144426)
 * [Carbon, coal, glass, ceramics](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Carbon%2C%20coal%2C%20glass%2C%20ceramics)
@@ -56,7 +60,9 @@
 * [Cylinder record and duplicating technology](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Cylinder%20record%20and%20duplicating%20technology)
 * [Cylinder recording & reproducing apparatus](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Cylinder%20recording%20%26%20reproducing%20apparatus)
 * [Cylinder recordings](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Cylinder%20recordings)
-* [D](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**D
+
 * [Deaths and funerals](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Deaths%20and%20funerals)
 * [Dictating machines](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Dictating%20machines)
 * [Disc phonograph](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Disc%20phonograph)
@@ -65,7 +71,9 @@
 * [Disc recordings](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Disc%20recordings)
 * [District and alarm telegraphs (domestic telegraph)](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=District%20and%20alarm%20telegraphs%20%28domestic%20telegraph%29)
 * [Dynamos and generators](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Dynamos%20and%20generators)
-* [E](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**E**
+
 * [Economics](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Economics)
 * [Edicraft products](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Edicraft%20products)
 * [Edison effect and etheric force](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Edison%20effect%20and%20etheric%20force)
@@ -88,39 +96,53 @@
 * [Escapement and governor mechanisms](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Escapement%20and%20governor%20mechanisms)
 * [Evolution](https://edisondigital.rutgers.edu/item/146466)
 * [Expositions, demonstrations, lectures](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Expositions%2C%20demonstrations%2C%20lectures)
-* [F](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**F**
+
 * [Family history and genealogy](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Family%20history%20and%20genealogy)
 * [Finances](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Finances)
 * [Finances (TAE and family)](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Finances%20%28TAE%20and%20family%29)
 * [Financial operations (companies and organizations)](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Financial%20operations%20%28companies%20and%20organizations%29)
 * [Fluorescent lighting](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Fluorescent%20lighting)
 * [Foreign affairs](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Foreign%20affairs)
-* [G](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**G**
+
 * [Gardening and landscaping](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Gardening%20and%20landscaping)
 * [Gas, petroleum, and derivative products](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Gas%2C%20petroleum%2C%20and%20derivative%20products)
 * [General economic and business conditions](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=General%20economic%20and%20business%20conditions)
 * [Geology and other earth sciences](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Geology%20and%20other%20earth%20sciences)
-* [H](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**H**
+
 * [Health and medicine](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Health%20and%20medicine)
 * [Health and safety](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Health%20and%20safety)
 * [Heat and thermodynamics](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Heat%20and%20thermodynamics)
 * [Home and professional kinetoscope](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Home%20and%20professional%20kinetoscope)
-* [I](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**I**
+
 * [Immigration](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Immigration)
 * [Incandescent lamp](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Incandescent%20lamp)
 * [International business operations](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=International%20business%20operations)
 * [Inventions and creativity](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Inventions%20and%20creativity)
 * [Isolated stations](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Isolated%20stations)
-* [K](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**K**
+
 * [Kinetophone and other talking pictures](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Kinetophone%20and%20other%20talking%20pictures)
-* [L](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**L**
+
 * [Labor](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Labor)
 * [Liberty Loans](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Liberty%20Loans)
 * [Light and optics](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Light%20and%20optics)
 * [Literature](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Literature)
 * [Litigation](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Litigation)
 * [Loans](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Loans)
-* [M](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**M**
+
 * [Management (companies and organizations)](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Management%20%20%28companies%20and%20organizations%29)
 * [Manufacturing](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Manufacturing)
 * [Marine cables](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Marine%20cables)
@@ -142,18 +164,24 @@
 * [Motors](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Motors)
 * [Multiple telegraphy (duplex, quadruplex)](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Multiple%20telegraphy%20%28duplex%2C%20quadruplex%29)
 * [Music](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Music)
-* [N](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**N**
+
 * [National government (U.S.)](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=National%20government%20%28U.S.%29)
 * [Natural disasters](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Natural%20disasters)
 * [Newspapers, books, other publications](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Newspapers%2C%20books%2C%20other%20publications)
-* [O](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**O**
+
 * [Ore concentrate](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Ore%20concentrate)
 * [Ore exploration and mining](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Ore%20exploration%20and%20mining)
 * [Ore milling (non-iron ore)](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Ore%20milling%20%28non-iron%20ore%29)
 * [Ore milling and separation](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Ore%20milling%20and%20separation)
 * [Ore mills](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Ore%20mills)
 * [Ore processing and storage (after separation)](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Ore%20processing%20and%20storage%20%28after%20separation%29)
-* [P](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**P**
+
 * [Patent and legal counsel](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Patent%20and%20legal%20counsel)
 * [Patent application](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Patent%20application)
 * [Patent assignments, licenses, and royalties](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Patent%20assignments%2C%20licenses%2C%20and%20royalties)
@@ -177,7 +205,9 @@
 * [Psychology](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Psychology)
 * [Public relations and public opinion](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Public%20relations%20and%20public%20opinion)
 * [Purchases](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Purchases)
-* [R](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**R**
+
 * [Race, religion, ethnicity](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Race%2C%20religion%2C%20ethnicity)
 * [Radio-Phonograph](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Radio-Phonograph)
 * [Railroads and transportation](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Railroads%20and%20transportation)
@@ -192,7 +222,9 @@
 * [Research and development](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Research%20and%20development)
 * [Rolls and crushers](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Rolls%20and%20crushers)
 * [Rubber and goldenrod](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Rubber%20and%20goldenrod)
-* [S](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**S**
+
 * [Salaries, wages, and commissions](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Salaries%2C%20wages%2C%20and%20commissions)
 * [Sales and service](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Sales%20and%20service)
 * [Sand](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Sand)
@@ -210,7 +242,9 @@
 * [Stocks, bonds, and investments](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Stocks%2C%20bonds%2C%20and%20investments)
 * [Submarines and submarine warfare](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Submarines%20and%20submarine%20warfare)
 * [Switching and fusing](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Switching%20and%20fusing)
-* [T](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**T**
+
 * [TAE death and funeral](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=TAE%20death%20and%20funeral)
 * [TAE friends and associates](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=TAE%20friends%20and%20associates)
 * [TAE health](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=TAE%20health)
@@ -235,17 +269,23 @@
 * [Travel](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Travel)
 * [Travel (TAE and family)](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Travel%20%28TAE%20and%20family%29)
 * [Typewriter](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Typewriter)
-* [V](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**V**
+
 * [Vacuum and glass bulb](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Vacuum%20and%20glass%20bulb)
 * [Visual arts](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Visual%20arts)
 * [Vote recorder](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Vote%20recorder)
-* [W](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**W**
+
 * [Water power](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Water%20power)
 * [Wills and Estates](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Wills%20and%20Estates)
 * [Wireless and radio](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Wireless%20and%20radio)
 * [World War I](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=World%20War%20I)
 * [World War II](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=World%20War%20II)
-* [X](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**X**
+
 * [X-rays](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=X-rays)
 
 ***
