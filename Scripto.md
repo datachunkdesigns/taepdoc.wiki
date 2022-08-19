@@ -90,9 +90,9 @@ EXAMPLE
 
 > `#` There is a small piece of flange.
 >
-> # S small blow hole in other flange.
+> `#` S small blow hole in other flange.
 >
-> # The core of shaft seat for regulating valve is half an inch out of centre.
+> `#` The core of shaft seat for regulating valve is half an inch out of centre.
 
 will appear as:
 
@@ -107,12 +107,16 @@ will appear as:
 TEXT
 <nowiki />"</blockquote>"
 
-Adds style formatting for quotes
-
+Adds style formatting for quotes. This will appear as
 EXAMPLE
-<nowiki />"<blockquote>"
-“My impression of the enclosed [your letter] is that he has no claim in the least. He agreed to furnish certain pictures of the Edison Display for use in Official Album Etc., but dilly-dallied so long, went off to Manchester and elsewhere, leaving the work in the lurch, [illegible, hole in paper] the samples furnished were not as agreed, and I countermanded the order…
-<nowiki />"</blockquote>"
+
+`<nowiki />"<blockquote>"`
+`“My impression of the enclosed [your letter] is that he has no claim in the least. He agreed to furnish certain pictures of the Edison Display for use in Official Album Etc., but dilly-dallied so long, went off to Manchester and elsewhere, leaving the work in the lurch, [illegible, hole in paper] the samples furnished were not as agreed, and I countermanded the order…`
+`<nowiki />"</blockquote>"`
+
+Will appear as:
+
+> My impression of the enclosed [your letter] is that he has no claim in the least. He agreed to furnish certain pictures of the Edison Display for use in Official Album Etc., but dilly-dallied so long, went off to Manchester and elsewhere, leaving the work in the lurch, [illegible, hole in paper] the samples furnished were not as agreed, and I countermanded the order
 
 `"<nowiki />"`
 
