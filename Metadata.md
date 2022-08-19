@@ -23,7 +23,9 @@
 * [Aviation](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Aviation)
 * [Awards & honors/clubs & societies](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Awards%20%26%20honors%2Fclubs%20%26%20societies)
 * [Awards and honors](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Awards%20and%20honors)
-* [B](https://edisondigital.rutgers.edu/explore#reference-skiplinks)
+
+**B**
+
 * [Banking and bankers](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Banking%20and%20bankers)
 * [Biology](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Biology)
 * [Briquettes and bricker machinery](https://edisondigital.rutgers.edu/item?property%5B0%5D%5Bproperty%5D=dcterms%3Asubject&property%5B0%5D%5Btype%5D=eq&property%5B0%5D%5Btext%5D=Briquettes%20and%20bricker%20machinery)
