@@ -88,7 +88,7 @@ These are some of the wiki tags that you may need to use:
 
 EXAMPLE
 
-> "#" There is a small piece of flange.
+> `# T`here is a small piece of flange.
 >
 > "#" S small blow hole in other flange.
 >
