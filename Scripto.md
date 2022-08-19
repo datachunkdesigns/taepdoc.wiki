@@ -81,10 +81,11 @@ These are some of the wiki tags that you may need to use:
 
 EXAMPLE
 
-> "#" There is a small piece of flange.`<br>`
-> "#" S small blow hole in other flange.
->
-> "#" The core of shaft seat for regulating valve is half an inch out of centre.
+`"#" There is a small piece of flange.`
+
+`"#" S small blow hole in other flange.`
+
+`"#" The core of shaft seat for regulating valve is half an inch out of centre.`
 
 will appear as:
 
