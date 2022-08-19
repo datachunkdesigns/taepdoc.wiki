@@ -115,6 +115,8 @@ will appear as:
 
 > My impression of the enclosed [your letter] is that he has no claim in the least. He agreed to furnish certain pictures of the Edison Display for use in Official Album Etc., but dilly-dallied so long, went off to Manchester and elsewhere, leaving the work in the lurch, [illegible, hole in paper] the samples furnished were not as agreed, and I countermanded the order
 
+***
+
 `<nowiki />`
 
 Removes wiki formatting on a single line
