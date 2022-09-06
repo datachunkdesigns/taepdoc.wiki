@@ -1,5 +1,41 @@
 # Dublin Core
 
+## Title
+
+## Bibliographic Citation
+
+## Abstract (alt. Editor's Notes)
+
+## Creator (alt. Author)
+
+## recipient (alt. Recipient)
+
+## Relation (alt. Mentioned)
+
+## Date
+
+## Temporal Coverage (alt. Decade)
+
+## Type
+
+## Subject
+
+## Is Part Of (alt. Folder/Volume ID)
+
+## Source (alt. Microfilm ID)
+
+## Identifier (alt. Document ID)
+
+## uri (alt. URL)
+
+## Rights
+
+## Publisher
+
+## Date Created (alt. Timestamp)
+
+## Has Version
+
 ***
 
 # Other Metadata Fields
