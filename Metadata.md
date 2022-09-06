@@ -34,7 +34,7 @@ Temporal characteristics of the resource.
 The nature or genre of the resource.
 
 ### Subject
-The topic of the resource. _[Skip to subject list](github.com/datachunkdesigns/taepdoc/wiki/Metadata/#subject-list)_
+The topic of the resource. _[Skip to subject list](https://github.com/datachunkdesigns/taepdoc/wiki/Metadata#subject-list)_
 
 ### Folder/Volume ID (original: Is Part Of)
 A related resource in which the described resource is physically or logically included.
