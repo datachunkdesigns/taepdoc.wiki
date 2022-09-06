@@ -4,35 +4,35 @@
 
 ## Bibliographic Citation
 
-## Abstract (alt. Editor's Notes)
+## Editor's Notes (original: Abstract)
 
 ## Creator (alt. Author)
 
-## recipient (alt. Recipient)
+## Recipient (original: recipient)
 
-## Relation (alt. Mentioned)
+## Mentioned (original: Relation)
 
 ## Date
 
-## Temporal Coverage (alt. Decade)
+## Decade (original: Temporal Coverage)
 
 ## Type
 
 ## Subject
 
-## Is Part Of (alt. Folder/Volume ID)
+## Folder/Volume ID (original: Is Part Of)
 
-## Source (alt. Microfilm ID)
+## Microfilm ID (original: Source)
 
-## Identifier (alt. Document ID)
+## Document ID (original: Identifier)
 
-## uri (alt. URL)
+## URL (original: uri)
 
 ## Rights
 
 ## Publisher
 
-## Date Created (alt. Timestamp)
+## Timestamp (original: Date Created)
 
 ## Has Version
 
