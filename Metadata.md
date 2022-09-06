@@ -75,7 +75,7 @@ An unambiguous reference to the resource within a given context.
 ### Has Format
 A related resource that is substantially the same as the pre-existing described resource, but in another format.
 
-
+_**[NOTE FOR TEAM: Joan mentioned to me that some of the terms refer to different information depending on the sites (such as "HasVersion" for the Notebook collections versus the main collection). Can someone review the resource templates with me one more time to point out any metadata terms that need distinct descriptions for different resource templates?]**_
 
 
 ***
@@ -93,6 +93,7 @@ A transcription of a resource.
 ### translation
 A translation of a resource. _**[NOTE FOR TEAM: Are there any translated documents in TAEP or are they all in English?]**_
 
+[NOTE FOR TEAM: Are any other Vocabularies used?
 ***
 
 # Subject List
