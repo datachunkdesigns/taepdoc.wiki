@@ -7,58 +7,76 @@ These are the metadata fields commonly used for the TAEP Digital Edition and the
 ### Title
 A name given to the resource.
 
-## Bibliographic Citation
+### Bibliographic Citation
 A bibliographic reference for the resource. 
 
 _**[NOTE FOR TEAM: This metadata field is in the base resource template, but there is currently only 1 item using this metadata field, while all other metadata fields have a minimum of 10,000 items connected to them, should this one remain inn the documentation or be removed? - https://edisondigital.rutgers.edu/document/SB018023a#?c=&m=&s=&cv=&xywh=-518%2C-1%2C2435%2C1480]**_
 
-## Editor's Notes (original: Abstract)
+### Editor's Notes (original: Abstract)
 A summary of the resource.
 
-## Author (original: Creator)
+### Author (original: Creator)
 An entity primarily responsible for making the resource.
 
-## Recipient (original: recipient)
+### Recipient (original: recipient)
 An agent that receives a communication document.
 
-## Mentioned (original: Relation)
+### Mentioned (original: Relation)
 A related resource.
 
-## Date
+### Date
 A point or period of time associated with an event in the lifecycle of the resource.
 
-## Decade (original: Temporal Coverage)
+### Decade (original: Temporal Coverage)
 Temporal characteristics of the resource.
 
-## Type
+### Type
 The nature or genre of the resource.
 
-## Subject
-The topic of the resource. _A subject list is included below_
+### Subject
+The topic of the resource. _[Skip to subject list](github.com/datachunkdesigns/taepdoc/wiki/Metadata/#subject-list)_
 
-## Folder/Volume ID (original: Is Part Of)
+### Folder/Volume ID (original: Is Part Of)
 A related resource in which the described resource is physically or logically included.
 
-## Microfilm ID (original: Source)
+### Microfilm ID (original: Source)
 A related resource from which the described resource is derived.
 
-## Document ID (original: Identifier)
+### Document ID (original: Identifier)
 An unambiguous reference to the resource within a given context.
 
-## URL (original: uri)
+### URL (original: uri)
 Universal Resource Identifier of a document
 
-## Rights
+### Rights
 Information about rights held in and over the resource.
 
-## Publisher
+### Publisher
 An entity responsible for making the resource available.
 
-## Timestamp (original: Date Created)
+### Timestamp (original: Date Created)
 Date of creation of the resource.
 
-## Has Version
+### Has Version
 A related resource that is a version, edition, or adaptation of the described resource.
+
+## Item Set Resource Template
+
+### Description
+An account of the resource.
+
+## Item Set Search Resource Template
+
+### Identifier
+An unambiguous reference to the resource within a given context.
+
+## Notebook Resource Template
+
+### Has Format
+A related resource that is substantially the same as the pre-existing described resource, but in another format.
+
+
+
 
 ***
 
