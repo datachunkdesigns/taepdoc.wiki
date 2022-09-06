@@ -6,7 +6,7 @@
 
 ## Editor's Notes (original: Abstract)
 
-## Creator (alt. Author)
+## Author (original: Creator)
 
 ## Recipient (original: recipient)
 
