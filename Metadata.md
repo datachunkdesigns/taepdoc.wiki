@@ -80,7 +80,18 @@ A related resource that is substantially the same as the pre-existing described 
 
 ***
 
-# Other Metadata Fields
+# Other Vocabularies/Metadata Fields
+
+## Scripto
+
+### content
+A plain text representation of the content of a resource.
+
+### transcription
+A transcription of a resource.
+
+### translation
+A translation of a resource. _**[NOTE FOR TEAM: Are there any translated documents in TAEP or are they all in English?]**_
 
 ***
 
