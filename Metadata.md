@@ -1,6 +1,7 @@
 # Dublin Core
 
 ## Title
+A name given to the resource.
 
 ## Bibliographic Citation
 
