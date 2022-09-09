@@ -50,37 +50,72 @@ This is the admin screen which is loaded once a user logs in. On the left is a n
 The descriptions below correspond to the primary sections on the navigation pane that you will be using.
 
 
-**Sites** - Clicking on this will open a page that lists the “sites” associated with the collection. Sites are the public facing parts of the collection. From here, you can access and edit existing sites and create new sites. See Managing Sites. 
+**`Sites`** - Clicking on this will open a page that lists the “sites” associated with the collection. Sites are the public facing parts of the collection. From here, you can access and edit existing sites and create new sites. See Managing Sites. 
 
-**Resources > Items** - Here you will find all metadata records that exist within the Omeka-S site. These records may have been imported from the legacy system, or manually created by TAEP staff. The record can simply be a metadata record, without any attached images or other media. However, in the digital edition the majority of records are built around an image which is described by the metadata.
+**`Resources > Items`** - Here you will find all metadata records that exist within the Omeka-S site. These records may have been imported from the legacy system, or manually created by TAEP staff. The record can simply be a metadata record, without any attached images or other media. However, in the digital edition the majority of records are built around an image which is described by the metadata.
 
-**Resources > Items > Media** - Here you can find all media (JPGs, PDFs, etc.) that have been loaded to the system. It is not possible to upload a file without a record, and TAEP does not maintain image-level metadata. Therefore, the primary screen to manage records is Items.
+**`Resources > Items > Media`** - Here you can find all media (JPGs, PDFs, etc.) that have been loaded to the system. It is not possible to upload a file without a record, and TAEP does not maintain image-level metadata. Therefore, the primary screen to manage records is Items.
 
-**Resources > Item Sets** - Item sets are collections of items, which in the TAEP collection corresponds to a “folder”. All item sets should have at least one item in them. Item sets have their own metadata record, separate from the metadata associated with each individual item.
+**`Resources > Item Sets`** - Item sets are collections of items, which in the TAEP collection corresponds to a “folder”. All item sets should have at least one item in them. Item sets have their own metadata record, separate from the metadata associated with each individual item.
 
-**Resources > Resource Templates** - A resource template is a set of  pre-defined Properties to guide Item creation and the interpretation of Properties.
+**`Resources > Resource Templates`** - A resource template is a set of  pre-defined Properties to guide Item creation and the interpretation of Properties.
 
-**Admin > Users** - This area lets you see all user accounts, create new accounts, and reset passwords. Depending on circumstances, you may not have access to this area.
+**`Admin > Users`** - This area lets you see all user accounts, create new accounts, and reset passwords. Depending on circumstances, you may not have access to this area.
 
---
+***
 
-
-</div></b>
---
-
-
-</div></b>
-</div></b>
 ## Managing users 
+
+Use the left navigation pane to select Admin > Users to see the list of users who are able to log in to the site. 
+
 ### Adding a user to the system 
+
+You can add a new user to the site by choosing the “Add user” button in the top right. Required fields include the users email address, their name (“Display name”), and their role. 
+
 ### Resetting passwords 
+
+After creating the user, you can use the pencil icon next to the account name to reset the password to “Edison1”. Once you click on the pencil (edit icon), choose the Password tab to enter the password and then choose Save.
+
+Once you have created the account and set the password, send the user an email letting them know their login information.
+
+***
+
 ## Managing items 
+
 ### Viewing all items 
+
+Go to Resources > Items to view all items in the system. Currently, at the time of completing the legacy edition migration into Omeka-S, all items represent documents. However in the future there are many other possibilities for use of items such as notebooks, audio/visual material, or imported Archive.org records.
+
 ### Viewing media associated with an item 
-### Editing item metadata 
+
+To see what media is attached to an item, choose the pencil icon next to an item when in Resources > Items, and then navigate to the Media tab.
+
+The associated media (typically, JPGs or PDFs) will show on the left, and their display order can be adjusted by using click-and-drag on the hamburger menu icon at the beginning of each row. Each individual media attachment can also have its own metadata record. On the right, additional media can be attached via direct upload, via URL import (for instance, to a JPG file), and HTML can also be attached (e.g. notes, transcriptions, or other document content that is not in a separate file). Other formats become available depending on which modules are installed on the Omeka-S system.
+
+### Editing an item 
+
+To edit the metadata for an item, choose the pencil icon next to an item when in Resources > Items, and use the Values tab.
+
+Omeka-S uses the Dublin Core metadata standard to organize information. Refer to the appendix section of this document to review how the Dublin Core fields are utilized to describe different components of an Edison Papers document.
+
 ### Adding or replacing media in an item 
+
+To add or replace media in an item, choose the pencil icon next to an item when in Resources > Items, and then navigate to the Media tab. Use the Add Media pane on the right to choose “Upload” (this is the most common way).
+
+Then, an upload dialog box will appear at the bottom of the media list in the center of the screen and you can select the file to upload by clicking Browse. You do not need to set a title. Choose Save to complete the upload. Note that you can upload multiple files at once.
+
+Once the files are uploaded, if needed, you can re-order them by clicking-and-dragging the hamburger icon to the left of each image. This would most likely happen if you need to remove an existing image and replace it with a new one.
+
 ### Item titles 
+
+`coming soon...`
+
 ### Creating a new item 
+
+`coming soon...`
+
+***
+
 ## Managing media 
 ### Viewing media associated with all items 
 ## Managing item sets 
