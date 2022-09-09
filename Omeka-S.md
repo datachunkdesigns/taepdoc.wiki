@@ -42,6 +42,35 @@ In order for a particular item to show up on a particular site, the record must 
 ***
 
 ## Introduction to Admin Dashboard 
+
+Navigate to[ http://edisondigital.rutgers.edu/admin](http://edisondigital.rutgers.edu/admin) to log in. You will use an email address and password that is assigned to you by a DH specialist or IT staff.
+
+This is the admin screen which is loaded once a user logs in. On the left is a navigation pane, and on the right is your Admin Dashboard. The navigation pane includes a way to search all items and configure each of the components of Omeka-S including sites, items, item sets, users, modules, and site settings. 
+
+The descriptions below correspond to the primary sections on the navigation pane that you will be using.
+
+
+**Sites** - Clicking on this will open a page that lists the “sites” associated with the collection. Sites are the public facing parts of the collection. From here, you can access and edit existing sites and create new sites. See Managing Sites. 
+
+**Resources > Items** - Here you will find all metadata records that exist within the Omeka-S site. These records may have been imported from the legacy system, or manually created by TAEP staff. The record can simply be a metadata record, without any attached images or other media. However, in the digital edition the majority of records are built around an image which is described by the metadata.
+
+**Resources > Items > Media** - Here you can find all media (JPGs, PDFs, etc.) that have been loaded to the system. It is not possible to upload a file without a record, and TAEP does not maintain image-level metadata. Therefore, the primary screen to manage records is Items.
+
+**Resources > Item Sets** - Item sets are collections of items, which in the TAEP collection corresponds to a “folder”. All item sets should have at least one item in them. Item sets have their own metadata record, separate from the metadata associated with each individual item.
+
+**Resources > Resource Templates** - A resource template is a set of  pre-defined Properties to guide Item creation and the interpretation of Properties.
+
+**Admin > Users** - This area lets you see all user accounts, create new accounts, and reset passwords. Depending on circumstances, you may not have access to this area.
+
+--
+
+
+</div></b>
+--
+
+
+</div></b>
+</div></b>
 ## Managing users 
 ### Adding a user to the system 
 ### Resetting passwords 
