@@ -47,6 +47,8 @@ Approved media
 
 3. Click on the item name to view all item metadata.
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto01.png)
+
 To begin transcribing or to update a transcription that is in process or completed, click the “Transcribe” link. 
 
 NOTE: If there are more than one pages in the item, each page will have a separate media item and transcription.
