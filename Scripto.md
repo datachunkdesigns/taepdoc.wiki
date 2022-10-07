@@ -73,9 +73,17 @@ This is what you see after you click Transcribe on a new item:
 
 6. You can make notes in the  “Summarize your changes” field, if needed.
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto13.png)
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto10.png)
+
+NOTE: Before you save, select all text in the transcription box, and copy, in case there are any errors in saving, you will be able to simply paste and save again instead of redoing your work. 
+
 7. If your transcription is complete, mark the complete checkbox at the top of the page and then click save.
 
-NOTE: If your transcription is not complete, do not mark the complete checkbox at the top off the page when you save. The item will be marked “In Progress”.
+NOTE: If your transcription is not complete, **_do not mark_** the complete checkbox at the top off the page when you save. The item will be marked “In Progress”.
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto09.png)
 
 ***
 
@@ -152,14 +160,33 @@ will appear as:
 
 ***
 
+`<>`
+Text written as a comment on a document is marginalia and should  be  put  in `<>`. Note  that  text written as an addendum after the signature is a postscript, not marginalia.
+
+EXAMPLE
+[LB047122], Letter from Alfred Ord Tate to Edison United Phonograph Co, George N Morison, January 28th, 1891
+
+`<Not Sent>` is transcribed at the top of the letter and `<Nil>` is transcribed at the end of the paragraph on which  it is written.
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto06.png)
+
+
+***
+
 ## Editing a Transcription
 
 Open any item that is in process or completed and click Transcribe. From here you can edit, leave notes in the “summarize your changes” field, and save your progress, marking complete only if the transcription is ready for a final review. 
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto08.png)
 
 ***
 
 ## Reviewing Projects/Transcriptions
 
+_Instructions Coming Soon_
+
 ***
 
 ## Importing a Project
+
+After a project has been reviewed and approved, contact Nicole to import the project.
