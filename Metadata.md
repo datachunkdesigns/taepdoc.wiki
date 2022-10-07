@@ -25,7 +25,7 @@ An agent that receives a communication document.
 A related resource.
 
 ### Date
-A point or period of time associated with an event in the lifecycle of the resource.
+A point or period of time associated with an event in the lifecycle of the resource. Format is yyyy-mm-dd.
 
 ### Decade (original: Temporal Coverage)
 Temporal characteristics of the resource.
@@ -55,7 +55,7 @@ Information about rights held in and over the resource.
 An entity responsible for making the resource available.
 
 ### Timestamp (original: Date Created)
-Date of creation of the resource.
+Date of creation of the resource. This the same information as the Date field, but makes the date searchable. 
 
 ### Has Version
 A related resource that is a version, edition, or adaptation of the described resource.
