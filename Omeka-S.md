@@ -117,25 +117,108 @@ Once the files are uploaded, if needed, you can re-order them by clicking-and-dr
 ***
 
 ## Managing media 
+
 ### Viewing media associated with all items 
+
+Go to Resources > Items > Media to view all media associated with all items in the system. 
+
+Once you have 1000s of files loaded into the system, the only meaningful way to locate a particular file (for instance, to replace or update it) is through Advanced Search.
+
+***
+
 ## Managing item sets 
+
 ### Viewing all item sets 
+
+Go to Resources > Item Sets to view all item sets in the system. Currently, at the time of completing the legacy edition migration into Omeka-S, all item sets represent group locations (GLOCs) from the legacy system - however in the future there are other possibilities for use of item sets to logically group items together.
+
 ### Viewing items associated with an item set 
+
+Choose the triple-dot icon next to a particular item set to expand a listing which provides a hyperlink to the associated items. The items show in the right-hand information pane as a red hyperlink with the number of items.
+
+Note that the hyperlink brings you to a filtered view within the Items area, with a filter to only display the items associated with the particular item set. The filter/search query is shown directly beneath the Items header. Use the browser Back button if you want to return to the prior screen.
+
+***
+
+### Managing resource templates
+
+Resource Templates allow users to create custom sets of metadata properties that are given a name.  Indicating a particular template will automatically include the relevant metadata properties.
+
+Go to Resources > Resource Templates to browse existing Resource Templates. 
+
+The Base Resource Template for the Edison papers  includes the metadata fields used for all items in the collection. The Base Resource template is included in all Omeka-S installations and includes the metadata fields required by the Digital Public Library of America (DPLA). Additional metadata fields can be added.
+
+Clicking on the three dots next to the name of the field will give details about that field. 
+
+In the example above, clicking on the three dots next to the Title label brings up a drawer on the right that gives information about the field, including how many items include the field in its metadata.
+
+Clicking on the “Edit resource template” box opens up a page where the Base Resource items can be edited.  Clicking on the arrow by the Dublin Core option brings up a list of properties or metadata fields that can be added to the template.
+
+To edit a property, click on the pencil icon.  This will bring up a drawer on the right with options for editing the field
+
+For the Edison Papers, Dublin Core fields such as “Author” have Alternate labels which can be edited in this window. These are the labels that appear on the website.
+
+Under  “Other options” clicking on “Data types” will bring up a pull down menu with an “html” option. Use this for enabling html editing of a metadata field.  
+
+This [screencast](https://vimeo.com/290924872) gives further information on using and creating Resource Templates.
+
+***
+
 ### Editing item set metadata 
+
+***
+
 ### Adding items to an item set 
+
+***
+
 ### Item set titles 
+
+***
+
 ### Creating a new item set 
+
 ## Managing sites 
+
+***
+
 ### Viewing all sites 
+
+***
+
 ### “Main” site 
+
+***
+
 ### Exhibits 
+
+***
+
 ### Using sub-sites for special collections 
 ## Modules 
+
+***
+
 ### Installed modules 
+
+***
+
 ### Adjusting configuration 
 ## Images 
+
+***
+
 ### Image preparation & processing 
+
+***
+
 ### Bulk import of images 
 ## IIIF 
+
+***
+
 ### Manifests 
+
+***
+
 ### Viewers 
