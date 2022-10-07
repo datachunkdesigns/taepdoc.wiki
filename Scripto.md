@@ -181,7 +181,37 @@ Open any item that is in process or completed and click Transcribe. From here yo
 
 ***
 
+## Troubleshooting
+
+**_What if there are no items in my scripto project? _**
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto12.png)
+
+Though the project was added, it was not synced. Please send Paul a message providing the name of the project you would like to be synced:
+
+“[PROJECT NAME] needs to be synced in Scripto”
+ex: “LB-049 needs to be synced in Scripto”
+
+
+**_What if my project says “edit” instead of “transcribe”?_**
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto04.png)
+
+Proceed as if it says “transcribe” and send Paul a message:
+
+“Content Type settings for Scripto Project [PROJECT NAME] needs to be updated to Transcription.”
+
+***
+
 ## Reviewing Projects/Transcriptions
+
+ACCOUNT NEED: Omeka → review & approve approval ready projects
+PERMISSIONS: Minimum → “Supervisor” for reviewing
+	Global or Site Administrator for assigning reviewers to projects
+
+ACCOUNT NEED: TAEP Wiki → review & edit projects in pre-approval stage
+PERMISSIONS: Bureaucrat user group
+
 
 _Instructions Coming Soon_
 
