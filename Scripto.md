@@ -36,14 +36,18 @@ https://omeka.org/s/docs/user-manual/modules/scripto/#scripto-admin-dashboard
 
 1. Projects will appear as they are added to the transcription dashboard. If your project is not listed, please contact Paul to have it configured. 
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto05.png)
+
 2. Choose the collection you are working on to access the items in the collection.  
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto03.png)
 
 Information that appears on each item includes:
 
-Item name
-Date of last transcription, if application
-Status (New, In Process, Completed)
-Approved media
+* Item name
+* Date of last transcription, if application
+* Status (New, In Process, Completed)
+* Approved media
 
 3. Click on the item name to view all item metadata.
 
@@ -53,9 +57,17 @@ To begin transcribing or to update a transcription that is in process or complet
 
 NOTE: If there are more than one pages in the item, each page will have a separate media item and transcription.
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto11.png)
+
 This is what you see after you click Transcribe on a new item:
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto17.png)
+
 4. Copy and paste your transcription draft from your word document.
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto16.png)
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto15.png)
 
 5. Scan the transcription for errors, including punctuation and make any edits needed, as well as add any wiki tags for styling configuration. 
 
@@ -101,6 +113,7 @@ will appear as:
 2. S small blow hole in other flange.
 3. The core of shaft seat for regulating valve is half an inch out of centre.
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto07.png)
 
 ***
 
@@ -117,6 +130,8 @@ will appear as:
 
 > My impression of the enclosed [your letter] is that he has no claim in the least. He agreed to furnish certain pictures of the Edison Display for use in Official Album Etc., but dilly-dallied so long, went off to Manchester and elsewhere, leaving the work in the lurch, [illegible, hole in paper] the samples furnished were not as agreed, and I countermanded the order
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto02.png)
+
 ***
 
 `<nowiki />`
@@ -132,6 +147,8 @@ to use the "#" symbol as a text character and not to indicate a numbered list
 will appear as:
 
 `#123 Main St.`
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-scripto14.png)
 
 ***
 
