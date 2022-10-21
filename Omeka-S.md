@@ -6,7 +6,7 @@
 > What tasks does the manager do?
 > What prior knowledge should they have?
 
-> 10/1 Looking for prior emails with Joan’s job description
+> 10/1/21 Looking for prior emails with Joan’s job description
 
 ***
 
@@ -248,7 +248,7 @@ Universal Viewertroubleshooting | Integrates the Universal Viewer in order to cr
 
 `coming soon...`
 
-NOTE: Relevant for Part 4, Part 5, Part 6, maybe Villard Papers?
+> NOTE: Relevant for Part 4, Part 5, Part 6, maybe Villard Papers?
 
 
 ### Image preparation & processing 
