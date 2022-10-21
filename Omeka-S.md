@@ -166,11 +166,20 @@ This [screencast](https://vimeo.com/290924872) gives further information on usin
 
 ### Editing item set metadata 
 
+`coming soon...`
+
 ### Adding items to an item set 
+
+`coming soon...`
 
 ### Item set titles 
 
+`coming soon...`
+
 ### Creating a new item set 
+
+`coming soon...`
+
 
 ***
 
