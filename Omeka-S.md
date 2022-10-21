@@ -1,3 +1,7 @@
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management13.png)
+
+[http://edisondigital.rutgers.edu/ ](http://edisondigital.rutgers.edu/ )
+
 ## Omeka-S Manager Description 
 
 > e.g. Digital Humanities Specialist
@@ -45,7 +49,11 @@ In order for a particular item to show up on a particular site, the record must 
 
 Navigate to[ http://edisondigital.rutgers.edu/admin](http://edisondigital.rutgers.edu/admin) to log in. You will use an email address and password that is assigned to you by a DH specialist or IT staff.
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management03.png)
+
 This is the admin screen which is loaded once a user logs in. On the left is a navigation pane, and on the right is your Admin Dashboard. The navigation pane includes a way to search all items and configure each of the components of Omeka-S including sites, items, item sets, users, modules, and site settings. 
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management12.png)
 
 The descriptions below correspond to the primary sections on the navigation pane that you will be using.
 
@@ -68,13 +76,19 @@ The descriptions below correspond to the primary sections on the navigation pane
 
 Use the left navigation pane to select Admin > Users to see the list of users who are able to log in to the site. 
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management01.png)
+
 ### Adding a user to the system 
 
 You can add a new user to the site by choosing the “Add user” button in the top right. Required fields include the users email address, their name (“Display name”), and their role. 
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management15.png)
+
 ### Resetting passwords 
 
 After creating the user, you can use the pencil icon next to the account name to reset the password to “Edison1”. Once you click on the pencil (edit icon), choose the Password tab to enter the password and then choose Save.
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management08.png)
 
 Once you have created the account and set the password, send the user an email letting them know their login information.
 
@@ -86,9 +100,13 @@ Once you have created the account and set the password, send the user an email l
 
 Go to Resources > Items to view all items in the system. Currently, at the time of completing the legacy edition migration into Omeka-S, all items represent documents. However in the future there are many other possibilities for use of items such as notebooks, audio/visual material, or imported Archive.org records.
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management20.png)
+
 ### Viewing media associated with an item 
 
 To see what media is attached to an item, choose the pencil icon next to an item when in Resources > Items, and then navigate to the Media tab.
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management22.png)
 
 The associated media (typically, JPGs or PDFs) will show on the left, and their display order can be adjusted by using click-and-drag on the hamburger menu icon at the beginning of each row. Each individual media attachment can also have its own metadata record. On the right, additional media can be attached via direct upload, via URL import (for instance, to a JPG file), and HTML can also be attached (e.g. notes, transcriptions, or other document content that is not in a separate file). Other formats become available depending on which modules are installed on the Omeka-S system.
 
@@ -96,11 +114,15 @@ The associated media (typically, JPGs or PDFs) will show on the left, and their 
 
 To edit the metadata for an item, choose the pencil icon next to an item when in Resources > Items, and use the Values tab.
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management19.png)
+
 Omeka-S uses the Dublin Core metadata standard to organize information. Refer to the appendix section of this document to review how the Dublin Core fields are utilized to describe different components of an Edison Papers document.
 
 ### Adding or replacing media in an item 
 
 To add or replace media in an item, choose the pencil icon next to an item when in Resources > Items, and then navigate to the Media tab. Use the Add Media pane on the right to choose “Upload” (this is the most common way).
+
+![](![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management21.png))
 
 Then, an upload dialog box will appear at the bottom of the media list in the center of the screen and you can select the file to upload by clicking Browse. You do not need to set a title. Choose Save to complete the upload. Note that you can upload multiple files at once.
 
@@ -122,7 +144,11 @@ Once the files are uploaded, if needed, you can re-order them by clicking-and-dr
 
 Go to Resources > Items > Media to view all media associated with all items in the system. 
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management14.png)
+
 Once you have 1000s of files loaded into the system, the only meaningful way to locate a particular file (for instance, to replace or update it) is through Advanced Search.
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management09.png)
 
 ***
 
@@ -132,11 +158,17 @@ Once you have 1000s of files loaded into the system, the only meaningful way to 
 
 Go to Resources > Item Sets to view all item sets in the system. Currently, at the time of completing the legacy edition migration into Omeka-S, all item sets represent group locations (GLOCs) from the legacy system - however in the future there are other possibilities for use of item sets to logically group items together.
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management15.png)
+
 ### Viewing items associated with an item set 
 
 Choose the triple-dot icon next to a particular item set to expand a listing which provides a hyperlink to the associated items. The items show in the right-hand information pane as a red hyperlink with the number of items.
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management05.jpg)
+
 Note that the hyperlink brings you to a filtered view within the Items area, with a filter to only display the items associated with the particular item set. The filter/search query is shown directly beneath the Items header. Use the browser Back button if you want to return to the prior screen.
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management11.png)
 
 ***
 
@@ -146,15 +178,25 @@ Resource Templates allow users to create custom sets of metadata properties that
 
 Go to Resources > Resource Templates to browse existing Resource Templates. 
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management04.jpg)
+
 The Base Resource Template for the Edison papers  includes the metadata fields used for all items in the collection. The Base Resource template is included in all Omeka-S installations and includes the metadata fields required by the Digital Public Library of America (DPLA). Additional metadata fields can be added.
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management06.jpg)
+
 Clicking on the three dots next to the name of the field will give details about that field. 
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management17.jpg)
 
 In the example above, clicking on the three dots next to the Title label brings up a drawer on the right that gives information about the field, including how many items include the field in its metadata.
 
 Clicking on the “Edit resource template” box opens up a page where the Base Resource items can be edited.  Clicking on the arrow by the Dublin Core option brings up a list of properties or metadata fields that can be added to the template.
 
-To edit a property, click on the pencil icon.  This will bring up a drawer on the right with options for editing the field
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management16.png)
+
+To edit a property, click on the pencil icon.  This will bring up a drawer on the right with options for editing the field.
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management10.jpg)
 
 For the Edison Papers, Dublin Core fields such as “Author” have Alternate labels which can be edited in this window. These are the labels that appear on the website.
 
@@ -190,8 +232,12 @@ Omeka-S is built as a “multi-site system”. Think of Omeka-S as having two di
 VIEWING ALL SITES
 Choose Sites from the left navigation area to view a listing of all sites. Use the pencil icon to “open” a particular site.
 
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management07.png)
+
 MAIN SITE
 The “main site” is titled “Thomas A. Edison Papers Digital Edition” and is the site that appears when loading https://edisondigital.rutgers.edu/. All other sites would be in a sub-directory, e.g. edisondigital.rutgers.edu/exhibit1.
+
+![](http://dev-edison.rutgers.edu/wiki/2022wiki-omeka-management18.png)
 
 On the left pane, once you have selected a site via the pencil icon, a new menu appears with options:
 
