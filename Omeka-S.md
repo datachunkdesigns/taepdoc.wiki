@@ -166,59 +166,107 @@ This [screencast](https://vimeo.com/290924872) gives further information on usin
 
 ### Editing item set metadata 
 
-***
-
 ### Adding items to an item set 
-
-***
 
 ### Item set titles 
 
-***
-
 ### Creating a new item set 
+
+***
 
 ## Managing sites 
 
-***
+Omeka-S is built as a “multi-site system”. Think of Omeka-S as having two distinct and separate areas - the internal system which is used by staff, and the public system which is viewed on the web by users. Internally, there is just one site and one collection of all items and item sets. Externally, you must configure Omeka-S to display a certain set of resources on a particular site. The Edison Papers has one main site acting as the search and discovery interface for the entire collection of documents and folders within the archive. Beyond that, there are plans to use additional sites as exhibits. In the future, it is also possible to build new collections independently from the main document collection, for example Outside Repositories might become its own site, or Motion Picture Catalogs, or Patents. 
+
+VIEWING ALL SITES
+Choose Sites from the left navigation area to view a listing of all sites. Use the pencil icon to “open” a particular site.
+
+MAIN SITE
+The “main site” is titled “Thomas A. Edison Papers Digital Edition” and is the site that appears when loading https://edisondigital.rutgers.edu/. All other sites would be in a sub-directory, e.g. edisondigital.rutgers.edu/exhibit1.
+
+On the left pane, once you have selected a site via the pencil icon, a new menu appears with options:
+
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-0bc9aaa7-7fff-c399-ff1d-6269e7155003"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Menu | Available tabs | Description
+-- | -- | --
+Site admin | Info, Settings | Control the site’s URL and site-specific settings, both the Omeka-S built-in settings as well as specific module settings
+Pages |   | Create new information pages on the site that augment the search and discovery functions
+Navigation |   | Control the menu which appears on the site
+Resources | Items, Item sets | Set the filter which auto-selects the items associated with the site, as well as any particular item sets that are included outside of the item filter
+User permissions |   | Choose the user’s role for this particular site, separately from the role set for the internal system
+Theme | Edit theme settings | Choose the site’s theme and control any available theme settings
+Metadata Browse |   | Choose which metadata fields are clickable in the item metadata
+
+</div></b>
 
 ### Viewing all sites 
 
-***
-
 ### “Main” site 
-
-***
 
 ### Exhibits 
 
+### Using sub-sites for special collections 
+
 ***
 
-### Using sub-sites for special collections 
 ## Modules 
+
+INSTALLED MODULES
+
+There are several modules installed which add new functionality or capabilities to the Omeka-S system. The majority of them are “behind the scenes” and should only be modified by a digital architect or information technology staff.
+
+Several of the modules provide useful functionality that is both “visible” and might need to be modified per project requirements.
 
 ***
 
 ### Installed modules 
 
-***
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-1cd9012c-7fff-31a6-b695-c79c4f6a375c"><div dir="ltr" style="margin-left:0pt;" align="left">
+
+Bulk Export | Extensible bulk export and formatter module for admin and public sides
+-- | --
+Clean URLtroubleshooting | Displays clean, seo and readable URLs like https://example.org/first_collection/dc:identifier, with or without site slug, for resources, sites and pages
+Hide Propertiesmanaging fields | An Omeka S module allowing administrators to choose properties to hide from public view
+Metadata Browsemanaging fields | The Metadata Browse module makes it possible to browse all resources that share a value for a particular metadata property. It does this by adding a link below selected properties that reads "See all items with this value".
+Referencecreating indexes | Add glossary pages and blocks with the alphabetical indexes of specified classes and properties.
+Universal Viewertroubleshooting | Integrates the Universal Viewer in order to create carousels of virtual books from image files and to display any media file (pdf, audio, video, 3D…) in a unified player.
+
+</div></b>
 
 ### Adjusting configuration 
-## Images 
 
 ***
 
+## Images 
+
+`coming soon...`
+
+NOTE: Relevant for Part 4, Part 5, Part 6, maybe Villard Papers?
+
+Image preparation & processing
+Bulk image import
+
 ### Image preparation & processing 
+
+`coming soon...`
 
 ***
 
 ### Bulk import of images 
-## IIIF 
+
+`coming soon...`
 
 ***
+
+## IIIF 
+
+`coming soon...`
 
 ### Manifests 
 
-***
+`coming soon...`
 
 ### Viewers 
+
+`coming soon...`
