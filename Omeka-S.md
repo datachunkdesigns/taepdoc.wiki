@@ -202,25 +202,29 @@ Metadata Browse |   | Choose which metadata fields are clickable in the item me
 
 ### Viewing all sites 
 
+`coming soon...`
+
 ### “Main” site 
+
+`coming soon...`
 
 ### Exhibits 
 
+`coming soon...`
+
 ### Using sub-sites for special collections 
+
+`coming soon...`
 
 ***
 
 ## Modules 
 
-INSTALLED MODULES
+### Installed modules 
 
 There are several modules installed which add new functionality or capabilities to the Omeka-S system. The majority of them are “behind the scenes” and should only be modified by a digital architect or information technology staff.
 
 Several of the modules provide useful functionality that is both “visible” and might need to be modified per project requirements.
-
-***
-
-### Installed modules 
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-1cd9012c-7fff-31a6-b695-c79c4f6a375c"><div dir="ltr" style="margin-left:0pt;" align="left">
 
@@ -236,6 +240,8 @@ Universal Viewertroubleshooting | Integrates the Universal Viewer in order to cr
 
 ### Adjusting configuration 
 
+`coming soon...`
+
 ***
 
 ## Images 
@@ -244,8 +250,6 @@ Universal Viewertroubleshooting | Integrates the Universal Viewer in order to cr
 
 NOTE: Relevant for Part 4, Part 5, Part 6, maybe Villard Papers?
 
-Image preparation & processing
-Bulk image import
 
 ### Image preparation & processing 
 
